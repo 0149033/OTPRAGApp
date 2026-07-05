@@ -1,0 +1,8 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+openai>=2.0.0
+python-multipart==0.0.9
+python-dotenv
+pydantic-settings
+numpy
+chromadb
